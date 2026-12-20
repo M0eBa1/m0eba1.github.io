@@ -1,16 +1,20 @@
 {
   "servers":[
     {
-    "name": "[M0eBa1]",
-    "address": "https://anisette.abbab.de/"
+    "name": "[Jkcoxson-Base]",
+    "address": "https://ani.jkcoxson.com"
     },
     {
-    "name": "[SideStore]",
-    "address": "https://new.ani.sidestore.io/"
+    "name": "[stikstore]",
+    "address": "https://ani2.stikstore.app"
     },
     {
-      "name": "[Jkcoxson]",
+      "name": "[Jkcoxson-Mac]",
       "address": "https://mac-ani.jkcoxson.com"
+    },
+    {
+      "name": "[SideStore-New]",
+      "address": "https://new.ani.sidestore.io"
     }
   ]
 }
